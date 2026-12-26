@@ -1,5 +1,9 @@
 {
+<<<<<<< HEAD
   "name": "exercise-2",
+=======
+  "name": "my-app",
+>>>>>>> 6870558e5625eaf20be75a6595d02415e5d59d62
   "version": "0.1.0",
   "private": true,
   "scripts": {
